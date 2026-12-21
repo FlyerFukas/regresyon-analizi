@@ -1,5 +1,9 @@
 # regresyon: regresyon analizi, tanı ve düzeltme (R)
 
+<p align="center">
+  <img src=".github/kapak.gif" alt="On bir nokta ve bir doğru; işaretlenen tek nokta çıkınca eğim 0,50'den 0,35'e iniyor" width="100%">
+</p>
+
 [English](README.md)
 
 Test edilmiş, Türkçe yorum veren bir regresyon R paketi. Bir sorunun çevresinde döner: y'yi açıklayıcılarla ilişkilendiren doğruyu (düzlemi) kur, katsayıları yorumla, sonra modelin
