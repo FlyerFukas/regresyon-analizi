@@ -1,0 +1,22 @@
+Package: regresyon
+Type: Package
+Title: Regresyon Analizi: Kestirim, Test, Tanı ve Düzeltme
+Version: 0.1.0
+Authors@R: person("Furkan", "Akduman", role = c("aut", "cre"),
+    email = "250136320+FlyerFukas@users.noreply.github.com")
+Description: Regresyon yöntemlerinin ve Montgomery, Peck ve Vining'in
+    Introduction to Linear Regression Analysis kitabındaki yöntemlerin test
+    edilmiş uygulaması: basit ve çoklu doğrusal regresyon (EKK, matris EKK,
+    orijinden geçen), t / tümel F / kısmi F testleri, güven ve önkestirim
+    aralıkları, varsayım denetimleri, ölçeklenmiş artıklar, kaldıraç ve etki
+    tanıları, çoklu bağlantı (VIF, koşul sayısı, varyans oranları), Box-Cox,
+    ağırlıklı EKK, polinom, kukla değişken, değişken seçimi, ridge ve temel
+    bileşenler. Her yöntem Türkçe yorumlu, varsayım denetimli bir "sonuc"
+    nesnesi döndürür.
+License: file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports: stats, utils, jsonlite
+Suggests: testthat (>= 3.0.0), car, lmtest, MASS, leaps, splines
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1

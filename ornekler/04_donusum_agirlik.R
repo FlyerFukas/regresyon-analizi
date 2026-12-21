@@ -1,0 +1,10 @@
+# Değişen varyans: Box-Cox önerisi ve kestirilmiş ağırlıklı EKK. (uydurma veri)
+# Çalıştır: Rscript ornekler/04_donusum_agirlik.R
+library(regresyon)
+set.seed(204)
+x <- runif(60, 1, 10)
+y <- exp(1 + 0.25 * x + rnorm(60, sd = 0.15))
+d <- data.frame(x, y)
+print(coklu_regresyon(y ~ x, d)$varsayimlar)
+print(donusum_oner(y ~ x, d))
+print(agirlik_kestir(y ~ x, d))

@@ -1,0 +1,10 @@
+# Gübre miktarı verimi ne kadar artırıyor? Yeni tarla için öngörü aralığı. (uydurma veri)
+# Çalıştır: Rscript ornekler/01_basit_regresyon.R
+library(regresyon)
+set.seed(201)
+gubre <- rep(seq(50, 300, by = 50), each = 3)
+verim <- round(28 + 0.11 * gubre + rnorm(length(gubre), sd = 3), 1)
+s <- basit_regresyon(gubre, verim)
+print(s)
+print(basit_aralik(s, 220, "onkestirim"))
+print(uyum_eksikligi_testi(verim ~ gubre, data.frame(gubre, verim)))
