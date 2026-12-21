@@ -32,7 +32,7 @@ R 4.1 ya da üstü. Bağımlılık yalnız `stats`, `utils`, `jsonlite`.
 
 ```r
 # install.packages("remotes")
-remotes::install_github("FlyerFukas/regresyon-analizi")
+remotes::install_github("FlyerFukas/regression-analysis")
 ```
 
 ## Kullanım

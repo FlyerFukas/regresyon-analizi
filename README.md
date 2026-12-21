@@ -1,4 +1,4 @@
-# regresyon-analizi
+# Regression Analysis
 
 <p align="center">
   <img src=".github/kapak.gif" alt="Eleven points and a fitted line. One point is flagged, and refitting without it moves the slope from 0.50 to 0.35" width="100%">
@@ -33,7 +33,7 @@ A 30% smaller effect, from one row.
 
 ```r
 # install.packages("remotes")
-remotes::install_github("FlyerFukas/regresyon-analizi")
+remotes::install_github("FlyerFukas/regression-analysis")
 
 library(regresyon)
 d <- data.frame(x = anscombe$x3, y = anscombe$y3)
@@ -57,7 +57,7 @@ Each result explains itself in a Turkish sentence and lists the assumptions it c
 
 363 automated checks. Results are compared with R's `lm` and `anova`, and with the `car`, `lmtest`, `MASS` and `leaps` packages. Worked examples are recomputed by hand, and simulations check unbiasedness and interval coverage. Some methods follow Montgomery, Peck and Vining, *Introduction to Linear Regression Analysis* (5th ed.).
 
-Related: [zaman-serileri](https://github.com/FlyerFukas/zaman-serileri) for data over time, [dogrusal-modeller](https://github.com/FlyerFukas/dogrusal-modeller) for comparing models with an F test.
+Related: [time-series-forecasting](https://github.com/FlyerFukas/time-series-forecasting) for data over time, [linear-models](https://github.com/FlyerFukas/linear-models) for comparing models with an F test.
 
 ## Licence
 
